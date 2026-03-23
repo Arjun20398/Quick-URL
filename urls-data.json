@@ -1,0 +1,155 @@
+{
+  "categories": [
+    {
+      "name": "Temporal Workflows",
+      "urls": [
+        {
+          "content": "https://cloud.temporal.io/namespaces/sei-eu1.mslna/workflows",
+          "description": "Temporal - SEI EU1 Workflows",
+          "env": "eu1",
+          "tags": ["temporal", "sei", "eu1", "workflows"]
+        },
+        {
+          "content": "https://cloud.temporal.io/namespaces/sei-prod0.mslna/workflows",
+          "description": "Temporal - SEI Prod0 Workflows",
+          "env": "prod0",
+          "tags": ["temporal", "sei", "prod0", "production", "workflows"]
+        },
+        {
+          "content": "https://cloud.temporal.io/namespaces/sei-prod1.mslna/workflows",
+          "description": "Temporal - SEI Prod1 Workflows",
+          "env": "prod1",
+          "tags": ["temporal", "sei", "prod1", "production", "workflows"]
+        },
+        {
+          "content": "https://cloud.temporal.io/namespaces/sei-prod2.mslna/workflows",
+          "description": "Temporal - SEI Prod2 Workflows",
+          "env": "prod2",
+          "tags": ["temporal", "sei", "prod2", "production", "workflows"]
+        },
+        {
+          "content": "https://cloud.temporal.io/namespaces/sei-prod3.mslna/workflows",
+          "description": "Temporal - SEI Prod3 Workflows",
+          "env": "prod3",
+          "tags": ["temporal", "sei", "prod3", "production", "workflows"]
+        },
+        {
+          "content": "https://cloud.temporal.io/namespaces/sei-qa-auth-temporal.mslna/workflows",
+          "description": "Temporal - SEI QA Auth Workflows",
+          "env": "qa",
+          "tags": ["temporal", "sei", "qa", "auth", "workflows"]
+        }
+      ]
+    },
+    {
+      "name": "Kubernetes Workloads",
+      "urls": [
+        {
+          "content": "https://console.cloud.google.com/kubernetes/workload/overview?project=qa-setup&authuser=0",
+          "description": "GCP Kubernetes - QA Workloads",
+          "env": "qa",
+          "tags": ["kubernetes", "gcp", "qa", "workloads", "k8s"]
+        },
+        {
+          "content": "https://console.cloud.google.com/kubernetes/workload/overview?project=prod-prod0-3966&authuser=0",
+          "description": "GCP Kubernetes - Prod0 Workloads",
+          "env": "prod0",
+          "tags": ["kubernetes", "gcp", "prod0", "production", "workloads", "k8s"]
+        },
+        {
+          "content": "https://console.cloud.google.com/kubernetes/workload/overview?project=prod-setup-205416&authuser=0",
+          "description": "GCP Kubernetes - Prod Workloads",
+          "env": "prod",
+          "tags": ["kubernetes", "gcp", "prod", "production", "workloads", "k8s"]
+        },
+        {
+          "content": "https://console.cloud.google.com/kubernetes/workload/overview?project=prod-eu1-9e4b&authuser=0",
+          "description": "GCP Kubernetes - EU1 Workloads",
+          "env": "eu1",
+          "tags": ["kubernetes", "gcp", "eu1", "production", "workloads", "k8s"]
+        }
+      ]
+    },
+    {
+      "name": "Dataproc Jobs",
+      "urls": [
+        {
+          "content": "https://console.cloud.google.com/dataproc/jobs?authuser=0&inv=1&invt=Ab2ceQ&project=levelops-api-and-data",
+          "description": "GCP Dataproc - US Prod Jobs",
+          "env": "prod",
+          "tags": ["dataproc", "gcp", "us", "prod", "production", "jobs"]
+        },
+        {
+          "content": "https://console.cloud.google.com/dataproc/jobs?project=levelops-dev",
+          "description": "GCP Dataproc - QA Jobs",
+          "env": "qa",
+          "tags": ["dataproc", "gcp", "qa", "jobs"]
+        },
+        {
+          "content": "https://console.cloud.google.com/dataproc/jobs?authuser=0&inv=1&invt=Ab2ceQ&project=propelo-eu1",
+          "description": "GCP Dataproc - EU Jobs",
+          "env": "eu1",
+          "tags": ["dataproc", "gcp", "eu", "eu1", "production", "jobs"]
+        }
+      ]
+    },
+    {
+      "name": "GCS Ingestion Storage",
+      "urls": [
+        {
+          "content": "https://console.cloud.google.com/storage/browser/sei-qa-ingestion/data;tab=objects?authuser=0&inv=1&invt=Ab2c9A&project=qa-setup&prefix=&forceOnObjectsSortingFiltering=false",
+          "description": "GCS Storage - QA Ingestion Files",
+          "env": "qa",
+          "tags": ["gcs", "storage", "ingestion", "files", "qa", "bucket"]
+        },
+        {
+          "content": "https://console.cloud.google.com/storage/browser/sei-prod1-ingestion;tab=objects?forceOnBucketsSortingFiltering=true&authuser=0&inv=1&invt=Ab3ElQ&project=prod-setup-205416&prefix=&forceOnObjectsSortingFiltering=false",
+          "description": "GCS Storage - Prod1 Ingestion Files",
+          "env": "prod1",
+          "tags": ["gcs", "storage", "ingestion", "files", "prod1", "production", "bucket"]
+        },
+        {
+          "content": "https://console.cloud.google.com/storage/browser/sei-prod2-ingestion;tab=objects?forceOnBucketsSortingFiltering=true&authuser=0&inv=1&invt=Ab3ElQ&project=prod-setup-205416&prefix=&forceOnObjectsSortingFiltering=false",
+          "description": "GCS Storage - Prod2 Ingestion Files",
+          "env": "prod2",
+          "tags": ["gcs", "storage", "ingestion", "files", "prod2", "production", "bucket"]
+        },
+        {
+          "content": "https://console.cloud.google.com/storage/browser/sei-prod3-ingestion;tab=objects?forceOnBucketsSortingFiltering=true&authuser=0&inv=1&invt=Ab3ElQ&project=prod-setup-205416&prefix=&forceOnObjectsSortingFiltering=false",
+          "description": "GCS Storage - Prod3 Ingestion Files",
+          "env": "prod3",
+          "tags": ["gcs", "storage", "ingestion", "files", "prod3", "production", "bucket"]
+        },
+        {
+          "content": "https://console.cloud.google.com/storage/browser/sei-eu1-ingestion?authuser=0&inv=1&invt=Ab3ElQ&project=prod-eu1-9e4b",
+          "description": "GCS Storage - EU1 Ingestion Files",
+          "env": "eu1",
+          "tags": ["gcs", "storage", "ingestion", "files", "eu1", "production", "bucket"]
+        }
+      ]
+    },
+    {
+      "name": "Adhoc Tools",
+      "urls": [
+        {
+          "content": "https://monitoring.harness.io/d/ZJD3rKZIz1/sei-microservice-version-dashboard?orgId=1&from=now-3h&to=now&timezone=browser&var-datasource=9073961d-07a4-44b8-8bfd-4b32a4ee7a74&refresh=5m",
+          "description": "Harness - SEI Microservice Version Dashboard",
+          "env": null,
+          "tags": ["harness", "monitoring", "sei", "version", "dashboard", "versions"]
+        },
+        {
+          "content": "https://jsonformatter.org/",
+          "description": "JSON Formatter - Format and validate JSON",
+          "env": null,
+          "tags": ["json", "formatter", "validator", "tool"]
+        },
+        {
+          "content": "https://www.epochconverter.com/",
+          "description": "Epoch Converter - Unix timestamp converter",
+          "env": null,
+          "tags": ["epoch", "time", "timestamp", "converter", "unix", "tool"]
+        }
+      ]
+    }
+  ]
+}

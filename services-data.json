@@ -1,0 +1,161 @@
+{
+  "environments": {
+    "qa": {
+      "name": "QA",
+      "baseUrl": "https://console.cloud.google.com/kubernetes/deployment/us-west1/qa-private/harness-helm-new/{service}/overview?authuser=0&project=qa-setup",
+      "tags": ["qa", "kubernetes", "gcp"]
+    },
+    "prod0": {
+      "name": "Prod0",
+      "baseUrl": "https://console.cloud.google.com/kubernetes/deployment/us-west1/prod0/harness/{service}/overview?authuser=0&inv=1&invt=Ab4M6g&project=prod-prod0-3966",
+      "tags": ["prod0", "production", "kubernetes", "gcp"]
+    },
+    "prod1": {
+      "name": "Prod1",
+      "baseUrl": "https://console.cloud.google.com/kubernetes/deployment/us-west1/prod-private-uswest1-primary/prod1/{service}/overview?authuser=0&project=prod-setup-205416",
+      "tags": ["prod1", "production", "kubernetes", "gcp"]
+    },
+    "prod2": {
+      "name": "Prod2",
+      "baseUrl": "https://console.cloud.google.com/kubernetes/deployment/us-west1/prod-private-uswest1-primary/prod2/{service}/overview?authuser=0&project=prod-setup-205416",
+      "tags": ["prod2", "production", "kubernetes", "gcp"]
+    },
+    "prod3": {
+      "name": "Prod3",
+      "baseUrl": "https://console.cloud.google.com/kubernetes/deployment/us-west1/prod-private-uswest1-primary/prod3/{service}/overview?authuser=0&project=prod-setup-205416",
+      "tags": ["prod3", "production", "kubernetes", "gcp"]
+    },
+    "eu1": {
+      "name": "EU1",
+      "baseUrl": "https://console.cloud.google.com/kubernetes/deployment/europe-west1/eu1/harness/{service}/overview?authuser=0&project=prod-eu1-9e4b",
+      "tags": ["eu1", "production", "kubernetes", "gcp"]
+    }
+  },
+  "services": [
+    {
+      "name": "sei-atlassian-connect",
+      "description": "SEI Atlassian Connect Service",
+      "tags": ["atlassian", "connect"]
+    },
+    {
+      "name": "sei-common-secrets-maps",
+      "description": "SEI Common Secrets Maps",
+      "tags": ["secrets", "maps", "common"]
+    },
+    {
+      "name": "sei-events-svc",
+      "description": "SEI Events Service",
+      "tags": ["events", "service"]
+    },
+    {
+      "name": "sei-ingestion-control-plane",
+      "description": "SEI Ingestion Control Plane",
+      "tags": ["ingestion", "control", "plane"]
+    },
+    {
+      "name": "sei-ingestion-default-agent",
+      "description": "SEI Ingestion Default Agent",
+      "tags": ["ingestion", "agent", "default"]
+    },
+    {
+      "name": "sei-internal-api",
+      "description": "SEI Internal API",
+      "tags": ["internal", "api"]
+    },
+    {
+      "name": "sei-runbooks",
+      "description": "SEI Runbooks",
+      "tags": ["runbooks"]
+    },
+    {
+      "name": "sei-secrets-manager",
+      "description": "SEI Secrets Manager",
+      "tags": ["secrets", "manager"]
+    },
+    {
+      "name": "sei-tenitor",
+      "description": "SEI Tenitor",
+      "tags": ["tenitor"]
+    },
+    {
+      "name": "sei-trellis-controller",
+      "description": "SEI Trellis Controller",
+      "tags": ["trellis", "controller"]
+    },
+    {
+      "name": "sei-trellis-worker",
+      "description": "SEI Trellis Worker",
+      "tags": ["trellis", "worker"]
+    },
+    {
+      "name": "sei-ui",
+      "description": "SEI UI",
+      "tags": ["ui", "frontend"]
+    },
+    {
+      "name": "sei-etl-service-worker",
+      "description": "SEI ETL Service Worker",
+      "tags": ["etl", "worker", "service"]
+    },
+    {
+      "name": "sei-etl-service-scheduler",
+      "description": "SEI ETL Service Scheduler",
+      "tags": ["etl", "scheduler", "service"]
+    },
+    {
+      "name": "sei-faceted-search-controller-service",
+      "description": "SEI Faceted Search Controller",
+      "tags": ["faceted", "search", "controller"]
+    },
+    {
+      "name": "sei-faceted-search-worker-service",
+      "description": "SEI Faceted Search Worker",
+      "tags": ["faceted", "search", "worker"]
+    },
+    {
+      "name": "sei-scheduled-tasks-controller-service",
+      "description": "SEI Scheduled Tasks Controller",
+      "tags": ["scheduled", "tasks", "controller"]
+    },
+    {
+      "name": "sei-scheduled-tasks-worker-service",
+      "description": "SEI Scheduled Tasks Worker",
+      "tags": ["scheduled", "tasks", "worker"]
+    },
+    {
+      "name": "sei-api",
+      "description": "SEI API",
+      "tags": ["api"]
+    },
+    {
+      "name": "sei-events-api",
+      "description": "SEI Events API",
+      "tags": ["events", "api"]
+    },
+    {
+      "name": "sei-runbook-api",
+      "description": "SEI Runbook API",
+      "tags": ["runbook", "api"]
+    },
+    {
+      "name": "sei-secrets-manager-service",
+      "description": "SEI Secrets Manager Service",
+      "tags": ["secrets", "manager", "service"]
+    },
+    {
+      "name": "sei-tenitor-service",
+      "description": "SEI Tenitor Service",
+      "tags": ["tenitor", "service"]
+    },
+    {
+      "name": "sei-temporal-ingestion-worker",
+      "description": "SEI Temporal Ingestion Worker",
+      "tags": ["temporal", "ingestion", "worker"]
+    },
+    {
+      "name": "sei-temporal-etl-worker",
+      "description": "SEI Temporal ETL Worker",
+      "tags": ["temporal", "etl", "worker"]
+    }
+  ]
+}

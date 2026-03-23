@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Quick URL Search",
+  "version": "1.1",
+  "description": "Search and navigate to URLs quickly from the omnibox",
+  "permissions": [
+    "activeTab"
+  ],
+  "omnibox": {
+    "keyword": "url"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Quick URL Search"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["urls-data.json", "services-data.json"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
